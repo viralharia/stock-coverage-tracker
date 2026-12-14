@@ -1,6 +1,31 @@
 {
   "picks": [
     {
+      "symbol": "ELECTCAST.NS",
+      "name": "Electrosteel Castings Ltd",
+      "source": "Katalyst Wealth",
+      "initiation_date": "2026-12-03",
+      "initiation_price": 62.63,
+      "initiation_price_date": "2026-12-03",
+      "target": null,
+      "rating": null,
+      "note": "Katalyst Wealth stock idea — mail 2026-12-03: '[Stock idea]: Electrosteel Casting: Electrosteel's promoters raised their stake 4.4 points in one quarter'. Mail states it is not a buy/sell recommendation (informational note); tracked as Katalyst's public idea flow, the Motilal Investment-Idea analogue. Market cap from screener.in (5 Dec 2026); Yahoo quote endpoint returned 401 from this network, so mcap was sourced manually. Sender: info@katalystwealth.com.",
+      "market_cap_cr": 3841.0,
+      "segment": "small",
+      "benchmark": "Nifty Smallcap 250",
+      "benchmark_symbol": "NIFTYSMLCAP250.NS",
+      "benchmark_init": 18051.1,
+      "benchmark_init_date": "2026-12-03",
+      "latest_price": 62.14,
+      "latest_date": "2026-12-04",
+      "benchmark_latest": 18005.75,
+      "benchmark_latest_date": "2026-12-04",
+      "stock_return_pct": -0.78,
+      "index_return_pct": -0.25,
+      "excess_pct": -0.53,
+      "updated_at": "2026-12-05T14:26:56+00:00"
+    },
+    {
       "symbol": "SANGHVIMOV.NS",
       "name": "Sanghvi Movers Limited",
       "source": "Katalyst Wealth",
